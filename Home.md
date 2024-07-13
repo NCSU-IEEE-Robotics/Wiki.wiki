@@ -15,7 +15,7 @@ Master list and notes on pages / content that need to be added or updated.
 Be sure to check out the [Github Formatting and Syntax Reference](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to keep our wiki pretty!
 
 > [!IMPORTANT] 
-> If you're working on one of these pages or want to claim one, leave initial next to it :)
+> If you're working on one of these pages or want to claim one, leave an initial next to it :)
 >
 > Thanks, -WS
 
