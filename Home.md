@@ -2,7 +2,7 @@
 This is the go-to spot for all our Robotics club resources from getting started guides to standards and continuity documentation.
 
 > [!TIP]
-> If you're new here, start with the [Github Intro](./wiki/Github-Intro). 
+> If you're new here, start with the [Github Intro](../Github-Intro). 
 
 # Content Overview
 Before you start contributing, please review our Standards Guide for guidelines about how our repositories, projects, and teams are structured.
