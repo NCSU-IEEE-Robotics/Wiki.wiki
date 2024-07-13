@@ -19,22 +19,56 @@ Be sure to check out the [Github Formatting and Syntax Reference](https://docs.g
 >
 > Thanks, -WS
 
-* Homepage (you are here) -WS
-* Github Introduction -WS
-* Installing Arduino IDE -WS
-* Installing VSCode -WS
- * Installing PlatformIO and other embedded toolchains
-* Installing KiCAD -WS
-  * Club KiCAD assets, file standards, and versioning
-  * Preparing board files for external board manufacturing / assembly services
-  * ECE Makerspace PCB Milling Guide
-* Installing SolidWorks Student (accessing your NCSU Student license)
-  * *This is more Chris's domain, but I'll work on adding basic info for now -WS*
-  * Club file standards, versioning, and folder structures
-  * CAD for 3D Printing Guide
-* ROS and the Nvidia Orion
-  * *Adam please help w/ this one, I'm clueleess -WS*
-  * ROS Development Software and Workflow
+* [x] Homepage (you are here) -WS
+* [ ] **Github Introduction** -WS
+   * Navigating the IEEE Robotics Github Organization
+     * Projects, Repositories, Teams
+     * Readmes and Wikis
+   * Intro to git
+* [ ] **Standards Guide** -WS
+   * Overview
+   * Github Docs
+   * Common Workflows
+   * File Structures
+     * Repositories
+     * Arduino IDE Projects
+     * PlatformIO Projects
+     * KiCAD Projects
+     * Solidworks Parts & Assemblies
+   * Code, Headers, Comments
+   * Circuit Schematics, Board Layouts
+   * CAD & Mechanical
+     * Solidworks
+     * 3D Printing
+   * *TODO: everything else I'm forgetting -WS*
+   * Templates
+     * Github Documentation & Wiki pages
+     * Repositories
+     * Headers
+     * Functions
+     * PlatformIO Projects
+     * Arduino Projects
+     * KiCAD Projects
+     * Solidworks Templates
+* [ ] **Arduino IDE** -WS
+   * Installing and setting up the Arduino IDE
+   * Current boards and libraries list
+* [ ] **VSCode & PlatformIO** -WS
+   * Installing and setting up PlatformIO 
+   * Current platforms, frameworks, and libraries list
+* [ ] **KiCAD** -WS
+    * Installation Guide
+    * Club KiCAD assets
+    * Preparing board files for external board manufacturing / assembly services
+    * ECE Makerspace PCB Milling Guide
+* [ ] **SolidWorks Student** 
+    * Install guide (and accessing your free NCSU Student license)
+    * *This is more Chris's domain, but I'll work on adding basic info for now -WS*
+    * Club file standards, versioning, and folder structures
+    * CAD for 3D Printing Guide
+* [ ] **ROS and the Nvidia Jetson / Orin**
+    * *Adam please help w/ this one, I'm clueleess -WS*
+    * ROS Development Software and Workflow
 
 ___
 **Page last updated:** July, 2024
