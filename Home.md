@@ -29,6 +29,7 @@ Be sure to check out the [Github Formatting and Syntax Reference](https://docs.g
    * Overview
    * Github Docs
    * Common Workflows
+   * Generative AI Guidelines
    * File Structures
      * Repositories
      * Arduino IDE Projects
