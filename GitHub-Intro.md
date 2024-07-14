@@ -39,9 +39,11 @@ In exchange for 45 minutes of your time, you'll be learning a highly valuable sk
 [![YouTube video thumbnail](https://img.youtube.com/vi/tRZGeaHPoaw/0.jpg)](https://www.youtube.com/watch?v=tRZGeaHPoaw)
 
 ## Git Terminals Vs GUIs
-If you prefer using a graphical interface (many people do!) instead of typing git commands, you can consider installing [GitHub Desktop](https://github.com/apps/desktop). With it, you can manage your local file copies and git repositories in a GUI with seamless GitHub integration. <br>
+If you prefer using a graphical interface (many people do!) instead of typing git commands, you can consider installing [GitHub Desktop](https://github.com/apps/desktop). With it, you can manage your local file copies and git repositories in a GUI with seamless GitHub integration.
+
 If you'll be sticking to a terminal and using git commands, understanding the commands is important. 
-The [W3Schools Git Tutorial](https://www.w3schools.com/git/) is a good reference. <br>
+The [W3Schools Git Tutorial](https://www.w3schools.com/git/) is a good reference.
+
 Some of the software we use (like VSCode) integrates git in its own user interface to make syncing your work with GitHub easy. You'll find details about this on each software's wiki page. 
 
 ## Markdown
