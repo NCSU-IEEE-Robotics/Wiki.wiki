@@ -67,7 +67,7 @@ Be sure to check out the [Github Formatting and Syntax Reference](https://docs.g
     * Install guide (and accessing your free NCSU Student license)
     * Club file standards, versioning, and folder structures
     * Exporting files for 3D printing
-* [ ] 3D Printing Guide
+* [ ] **3D Printing Guide**
 * [ ] **ROS and the Nvidia Jetson / Orin**
     * *Adam please help w/ this one, I'm clueleess -WS*
     * ROS Development Software and Workflow
