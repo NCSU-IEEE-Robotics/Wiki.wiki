@@ -39,7 +39,8 @@ In exchange for 45 minutes of your time, you'll be learning a highly valuable sk
 [![YouTube video thumbnail](https://img.youtube.com/vi/tRZGeaHPoaw/0.jpg)](https://www.youtube.com/watch?v=tRZGeaHPoaw)
 
 ## Git Terminals Vs GUIs
-If you prefer using a graphical interface (many people do!) instead of typing git commands, you can consider installing [GitHub Desktop](https://github.com/apps/desktop). With it, you can manage your local file copies and git repositories in a GUI with seamless GitHub integration.
+If you prefer using a graphical interface (many people do!) instead of typing git commands, you can consider installing [GitHub Desktop](https://github.com/apps/desktop). With it, you can manage your local file copies and git repositories in a GUI with seamless GitHub integration. <br>
+Here's a short [tutorial video on GitHub Desktop](https://www.youtube.com/watch?v=8Dd7KRpKeaE). *If you know you won't be using any git terminals, you can watch this video instead of the longer Crash Course video above!*
 
 If you'll be sticking to a terminal and using git commands, understanding the commands is important. 
 The [W3Schools Git Tutorial](https://www.w3schools.com/git/) is a good reference.
