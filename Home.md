@@ -4,10 +4,14 @@ This is the go-to spot for all our Robotics club resources from getting started 
 > [!TIP]
 > If you're new here, start with the [GitHub Intro](../wiki/GitHub-Intro). 
 
+<br>
+
 # Content Overview
 Before you start contributing, please review our Standards Guide for guidelines about how our repositories, projects, and teams are structured.
 
 *TODO: Put wiki tree here as pages are added*
+
+<br>
 
 # Documentation TODO List
 Master list and notes on pages / content that need to be added or updated.
@@ -72,6 +76,7 @@ Be sure to check out the [GitHub Formatting and Syntax Reference](https://docs.g
 * [ ] **ROS and the Nvidia Jetson / Orin**
     * *Adam please help w/ this one, I'm clueleess -WS*
     * ROS Development Software and Workflow
+
 
 ___
 **Page last updated:** July, 2024
