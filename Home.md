@@ -42,7 +42,7 @@ Be sure to check out the [Github Formatting and Syntax Reference](https://docs.g
      * Solidworks
      * 3D Printing
    * *TODO: everything else I'm forgetting -WS*
-* [ ] **Templates**
+* [ ] **Templates** -WS
    * Github Documentation & Wiki pages
    * Repositories & Projects
    * Code
