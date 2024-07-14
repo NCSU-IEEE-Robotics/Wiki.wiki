@@ -4,7 +4,7 @@
 # Welcome
 So this is the IEEE Robotics Wiki you've been hearing about. <br>What can you find here? 
 * A **GitHub Crash Course**
-  * GitHub *is not* different from collaborative platforms like G Suite or Office365; there is a small (but rewarding) learning curve
+  * Collaboration on GitHub *is not* like G Suite or Office365; there is a small (but rewarding) learning curve
   * If you're new to git and GitHub, we have plenty of resources to get you started!
 * **Software Instructions**
   * We have guides on how to install and configure the software we use (like the Arduino IDE, VSCode, PlatformIO, KiCAD, and Solidworks)
