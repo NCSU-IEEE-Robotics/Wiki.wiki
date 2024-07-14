@@ -2,7 +2,7 @@
 This is the go-to spot for all our Robotics club resources from getting started guides to standards and continuity documentation.
 
 > [!TIP]
-> If you're new here, start with the [Github Intro](../wiki/Github-Intro). 
+> If you're new here, start with the [GitHub Intro](../wiki/GitHub-Intro). 
 
 # Content Overview
 Before you start contributing, please review our Standards Guide for guidelines about how our repositories, projects, and teams are structured.
@@ -12,7 +12,7 @@ Before you start contributing, please review our Standards Guide for guidelines 
 # Documentation TODO List
 Master list and notes on pages / content that need to be added or updated.
 
-Be sure to check out the [Github Formatting and Syntax Reference](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to keep our wiki pretty!
+Be sure to check out the [GitHub Formatting and Syntax Reference](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to keep our wiki pretty!
 
 > [!IMPORTANT] 
 > If you're working on one of these pages or want to claim one, leave an initial next to it :)
@@ -20,14 +20,14 @@ Be sure to check out the [Github Formatting and Syntax Reference](https://docs.g
 > Thanks, -WS
 
 * [x] Homepage (you are here) -WS
-* [ ] **Github Introduction** -WS
-   * Navigating the IEEE Robotics Github Organization
+* [ ] **GitHub Introduction** -WS
+   * Navigating the IEEE Robotics GitHub Organization
      * Projects, Repositories, Teams
      * Readmes and Wikis
    * Intro to git
 * [ ] **Standards Guide** -WS
    * Overview
-   * Github Docs
+   * GitHub Docs
    * Common Workflows
    * Generative AI Guidelines
    * File Structures
@@ -43,7 +43,7 @@ Be sure to check out the [Github Formatting and Syntax Reference](https://docs.g
      * 3D Printing
    * *TODO: everything else I'm forgetting -WS*
 * [ ] **Templates** -WS
-   * Github Documentation & Wiki pages
+   * GitHub Documentation & Wiki pages
    * Repositories & Projects
    * Code
      * Headers
