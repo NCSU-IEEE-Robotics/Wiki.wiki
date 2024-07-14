@@ -28,3 +28,19 @@ You'll want to set aside 45 minutes to an hour to watch the video.
 You don't need to follow along with their examples unless you want to!
 
 # Navigating our GitHub Organization
+TODO: Org overview
+## Core Projects / Repositories
+### [.github](https://github.com/NCSU-IEEE-Robotics/.github) and [.github-private](https://github.com/NCSU-IEEE-Robotics/.github-private)
+TODO: Org profile pages
+### Wiki (You are here)
+TODO: Wiki Project (for tracking changes)
+TODO: Issues on the wiki repo for suggesting changes / updates / new content
+
+## Teams
+TODO: Organization-wide repos and projects vs Team ones. Where to put your work
+### Electrical
+TODO
+### Hardware
+TODO
+### Software
+TODO
