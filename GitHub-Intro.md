@@ -53,7 +53,7 @@ TODO: Org overview
 ### .github and .github-private
 When you visit our GitHub organization's [Overview page](https://github.com/NCSU-IEEE-Robotics) you'll be greeted by a big block of information, and above it you'll see *readme.md* in small text. This is called an [organization profile](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#organization-profile-readmes), and it's really just a readme file that's located in the [.github](https://github.com/NCSU-IEEE-Robotics/.github) and [.github-private](https://github.com/NCSU-IEEE-Robotics/.github-private) repositories for the organization. *Fun fact: you can create a readme.md [for your own GitHub profile](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme) as well*
 
-Our organization has two separate profile readmes. One is public, and is what people that aren't in our organization, or aren't logged into GitHub will see. That one is stored in the profile folder within the .github repo. The other is private, and is visible by default when our members view the organization.
+Our organization has two separate profile readmes. One is public, and is what people that aren't in our organization, or aren't logged into GitHub will see. That one is stored in the profile folder within the .github repo. The other is private, located in .github-private, and is visible by default when our members view the organization.
 
 
 ### Wiki (You are here)
