@@ -32,7 +32,7 @@ Git is at the core of GitHub. From [Wikipedia](https://en.wikipedia.org/wiki/Git
 What if you and your teammate are both working on the same code for a programming project? How do you combine the lines of code you wrote with theirs? Instead of manually overwriting files or copy-pasting all day, Git can merge the changes for you, warn you about conflicts, help you compare differences, and so much more!
 
 ## Crash Course
-If you've never used git or GitHub before, **we strongly recommend watching this intro video** to learn the basics. 
+If you've never used git or GitHub before, **we strongly recommend watching this video** to learn the basics. 
 In exchange for 45 minutes of your time, you'll be learning a highly valuable skill that engineers and programmers use every day. *You don't need to follow along with their examples unless you want to!*
 
 [![YouTube video thumbnail](https://img.youtube.com/vi/tRZGeaHPoaw/0.jpg)](https://www.youtube.com/watch?v=tRZGeaHPoaw)
