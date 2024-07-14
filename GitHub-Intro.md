@@ -4,7 +4,7 @@
 # Welcome
 So this is the IEEE Robotics Wiki you've been hearing about. <br>What can you find here? 
 * A **GitHub Crash Course**
-  * If you're new to git and Github, we have plenty of resources to get you started!
+  * If you're new to git and GitHub, we have plenty of resources to get you started!
 * **Software Instructions**
   * We have guides on how to install and configure the software we use (like the Arduino IDE, VSCode, PlatformIO, KiCAD, and Solidworks)
   * Even if you already have these installed, it's important to configure your software to match our needs. We have listings of specific addons, libraries, packages, and settings you'll need in order to work work with us effectively
