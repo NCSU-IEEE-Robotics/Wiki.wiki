@@ -1,5 +1,5 @@
-> [!NOTE] 
-> Documentation in progress; this page may change.
+> [!CAUTION] 
+> Documentation is in progress—this page may change!
 
 # Welcome
 So this is the IEEE Robotics Wiki. What can you find here? 
