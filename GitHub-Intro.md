@@ -38,8 +38,11 @@ In exchange for 45 minutes of your time, you'll be learning a highly valuable sk
 
 [![YouTube video thumbnail](https://img.youtube.com/vi/tRZGeaHPoaw/0.jpg)](https://www.youtube.com/watch?v=tRZGeaHPoaw)
 
-The [W3Schools Git Tutorial](https://www.w3schools.com/git/) is a good reference and lists common git commands. <br>
-Some of the software we use (like VSCode) integrates git in its user interface so you don't need to use a git terminal at all to keep your work in sync with our GitHub. You'll find details about this on each software's wiki page.
+## Git Terminals Vs GUIs
+If you prefer using a graphical interface (many people do!) instead of typing git commands, you can consider installing [GitHub Desktop](https://github.com/apps/desktop). With it, you can manage your local file copies and git repositories in a GUI with seamless GitHub integration. <br>
+If you'll be sticking to a terminal and using git commands, understanding the commands is important. 
+The [W3Schools Git Tutorial](https://www.w3schools.com/git/) is a good reference. <br>
+Some of the software we use (like VSCode) integrates git in its own user interface to make syncing your work with GitHub easy. You'll find details about this on each software's wiki page. 
 
 ## Markdown
 The text on each GitHub wiki and in each readme.md file uses markdown formatting to add headings, bold, italics, links, and other things. As you're writing documentation, we strongly recommend you familiarize yourself with the [GitHub markdown reference](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
