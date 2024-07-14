@@ -56,6 +56,11 @@ Be sure to check out the [GitHub Formatting and Syntax Reference](https://docs.g
    * Arduino Projects
    * KiCAD Projects
    * Solidworks Templates
+* [ ] **Common Apps** -WS
+   * Git & GitHub Desktop
+   * Google Drive & Apps (notes on what we store in drive vs here)
+   * Notepad++
+   * Mobile Apps
 * [ ] **Arduino IDE** -WS
    * Installing and setting up the Arduino IDE
    * Current boards and libraries list
