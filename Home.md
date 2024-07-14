@@ -63,10 +63,11 @@ Be sure to check out the [Github Formatting and Syntax Reference](https://docs.g
     * Preparing board files for external board manufacturing / assembly services
     * ECE Makerspace PCB Milling Guide
 * [ ] **SolidWorks Student** 
-    * Install guide (and accessing your free NCSU Student license)
     * *This is more Chris's domain, but I'll work on adding basic info for now -WS*
+    * Install guide (and accessing your free NCSU Student license)
     * Club file standards, versioning, and folder structures
-    * CAD for 3D Printing Guide
+    * Exporting files for 3D printing
+* [ ] 3D Printing Guide
 * [ ] **ROS and the Nvidia Jetson / Orin**
     * *Adam please help w/ this one, I'm clueleess -WS*
     * ROS Development Software and Workflow
