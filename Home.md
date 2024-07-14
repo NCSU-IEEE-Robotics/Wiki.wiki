@@ -42,15 +42,16 @@ Be sure to check out the [Github Formatting and Syntax Reference](https://docs.g
      * Solidworks
      * 3D Printing
    * *TODO: everything else I'm forgetting -WS*
-   * Templates
-     * Github Documentation & Wiki pages
-     * Repositories
+* [ ] **Templates**
+   * Github Documentation & Wiki pages
+   * Repositories & Projects
+   * Code
      * Headers
      * Functions
-     * PlatformIO Projects
-     * Arduino Projects
-     * KiCAD Projects
-     * Solidworks Templates
+   * PlatformIO Projects
+   * Arduino Projects
+   * KiCAD Projects
+   * Solidworks Templates
 * [ ] **Arduino IDE** -WS
    * Installing and setting up the Arduino IDE
    * Current boards and libraries list
