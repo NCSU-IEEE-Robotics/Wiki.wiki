@@ -6,7 +6,7 @@ This is the go-to spot for all our Robotics club resources from getting started 
 
 <br>
 
-# Content Overview
+# Wiki Overview & News
 Before you start contributing, please review our Standards Guide for guidelines about how our repositories, projects, and teams are structured.
 
 *TODO: Put wiki tree here as pages are added*
