@@ -13,8 +13,8 @@ So this is the IEEE Robotics Wiki. What can you find here?
   * To speed things up, we provide several different templates and boilerplate documentation that you can copy and use as needed
 
 
-___
-<!-- Next major section -->
+<br><br><br>
+<!-- White space between next major section -->
 
 
 # What is GitHub?
@@ -32,14 +32,12 @@ In exchange for 45 minutes of your time, you'll be learning a highly valuable sk
 
 [![YouTube video thumbnail](https://img.youtube.com/vi/tRZGeaHPoaw/0.jpg)](https://www.youtube.com/watch?v=tRZGeaHPoaw)
 
-
-
 ### Markdown
 The text on each GitHub wiki and in each readme.md file uses markdown formatting to add headings, bold, italics, links, and other things. As you're writing documentation, we strongly recommend you familiarize yourself with the [GitHub markdown reference](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 
-___
-<!-- Next major section -->
+<br><br><br>
+<!-- White space between next major section -->
 
 
 # Navigating our GitHub Organization
@@ -58,8 +56,8 @@ TODO: Wiki Project (changes, roadmap, progress tracker)
 TODO: Issues on the wiki repo for suggesting changes / updates / new content
 
 
-___
-<!-- Next major section -->
+<br><br><br>
+<!-- White space between next major section -->
 
 
 # Teams
