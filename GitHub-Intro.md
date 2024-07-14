@@ -2,14 +2,19 @@
 > Documentation is in progress—this page may change!
 
 # Welcome
-So this is the IEEE Robotics Wiki. What can you find here? 
-* Instructions on installing the software we use
-  * We also have details on how to configure your software and projects to match our needs. Here we'll list specific addons, libraries, and packages, and settings you'll need in order to work work with us effectively
-* Our Standards Guide
+So this is the IEEE Robotics Wiki you've been hearing about. <br>What can you find here? 
+* A **GitHub Crash Course**
+  * If you're new to using git and Github, we have plenty of resources to get you started!
+* Software Installation Instructions
+  * We have guides on how to install and configure the software we use (like the Arduino IDE, VSCode, PlatformIO, KiCAD, and Solidworks)
+  * Even if you already have these installed, it's important to configure your software to match our needs. We have listings of specific addons, libraries, packages, and settings you'll need in order to work work with us effectively
+* Our **Standards Guide**
   * Building our bot each year involves three subteams and dozens of smaller projects and tasks within each subteam
-  * Keeping all of that organized is vital to our success, so we made this guide to help everyone stay on the same page
+  * Keeping all of that organized is vital, so we made this guide to help everyone stay on the same page
   * It contains guidelines and examples of how to format your work (in all our various apps) so that it matches our team's needs.
-* Templates 
+* **Process Documentation** 
+  * We have several guides for common processes like programming microcontrollers, milling PCBs in the ECE Makerspace, and using our 3D printers
+* **Templates** 
   * To speed things up, we provide several different templates and boilerplate documentation that you can copy and use as needed
 
 
@@ -20,7 +25,7 @@ So this is the IEEE Robotics Wiki. What can you find here?
 # What is GitHub?
 GitHub is a collaborative platform that projects, teams, and even large corporations use to organize their work. It primarily hosts repositories, which are like single projects; they usually contain code or other relevant files, and can also feature readmes or wiki pages (like the one you're on now). 
 
-### What is Git?
+## What is Git?
 Git is at the core of GitHub. From [Wikipedia](https://en.wikipedia.org/wiki/Git):
 > Git is a [distributed version control](https://en.wikipedia.org/wiki/Distributed_version_control) system that tracks versions of files. It is often used to control source code by programmers collaboratively developing software.
 
@@ -32,7 +37,7 @@ In exchange for 45 minutes of your time, you'll be learning a highly valuable sk
 
 [![YouTube video thumbnail](https://img.youtube.com/vi/tRZGeaHPoaw/0.jpg)](https://www.youtube.com/watch?v=tRZGeaHPoaw)
 
-### Markdown
+## Markdown
 The text on each GitHub wiki and in each readme.md file uses markdown formatting to add headings, bold, italics, links, and other things. As you're writing documentation, we strongly recommend you familiarize yourself with the [GitHub markdown reference](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 
