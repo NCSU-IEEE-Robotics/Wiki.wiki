@@ -43,7 +43,7 @@ If you prefer using a graphical interface (many people do!) instead of typing gi
 Here's a short [tutorial video about GitHub Desktop](https://www.youtube.com/watch?v=8Dd7KRpKeaE)
 
 If you'll be sticking to a terminal and using git commands, understanding the commands is important. 
-The [W3Schools Git Tutorial](https://www.w3schools.com/git/) is a good reference.
+The [W3Schools Git Tutorial](https://www.w3schools.com/git/) is a good reference (and don't forget about the [`git help`](https://git-scm.com/docs/git-help) command).
 
 Some of the software we use (like VSCode) integrates git in its own user interface to make syncing your work with GitHub easy. You'll find details about this on each software's wiki page. 
 
