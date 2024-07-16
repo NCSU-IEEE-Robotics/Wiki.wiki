@@ -50,6 +50,12 @@ Some of the software we use (like VSCode) integrates git in its own user interfa
 ## Markdown
 The text on each GitHub wiki and in each readme.md file uses markdown formatting to add headings, bold, italics, links, and other things. As you're writing documentation, we strongly recommend you familiarize yourself with the [GitHub markdown reference](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
+## NCSU GitHub Accounts and IEEE Robotics
+If you've taken [E 115](https://e115.engr.ncsu.edu/introduction-to-xhtml/github-account-preparation/), you probably remember setting up a GitHub account to host your webpage project for the course. You did this on the [NCSU GitHub Enterprise](https://it.engr.ncsu.edu/services/github/) instance, a special version of GitHub that is internal to NC State. <br>
+Unfortunately, you won't be able to use that same account to contribute to our GitHub organization; we do not use GitHub Enterprise.
+
+**If you don't have one already, you'll need to make a non-enterprise GitHub account at https://github.com/signup** <br>
+GitHub does offer special benefits for students through [GitHub Education](https://github.com/education/students), including access to Coplilot (a generative AI coding companion). You can access these benefits by linking your student email address to your GitHub account.
 
 <br><br><br>
 <!-- White space between next major section -->
