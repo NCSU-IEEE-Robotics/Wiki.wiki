@@ -36,7 +36,8 @@ What if you and your teammate are both working on the same code for a programmin
 If you've taken [E 115](https://e115.engr.ncsu.edu/introduction-to-xhtml/github-account-preparation/), you probably remember setting up a GitHub account to host your webpage project for the course. You did this on the [NCSU GitHub Enterprise](https://it.engr.ncsu.edu/services/github/) instance, a special version of GitHub that is internal to NC State. <br>
 Unfortunately, you won't be able to use that same account to contribute to our GitHub organization; we do not use GitHub Enterprise.
 
-**If you don't have one already, you'll need to make a non-enterprise GitHub account at https://github.com/signup** <br>
+**If you don't have one already, you'll need to make a non-enterprise GitHub account at https://github.com/signup**
+
 GitHub does offer free benefits for students through [GitHub Education](https://github.com/education/students), including access to Coplilot (a generative AI coding companion). You can access these benefits via their [student application page](https://education.github.com/discount_requests/).
 
 ## Crash Course
