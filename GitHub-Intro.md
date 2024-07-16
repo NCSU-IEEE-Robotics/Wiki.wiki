@@ -37,7 +37,7 @@ If you've taken [E 115](https://e115.engr.ncsu.edu/introduction-to-xhtml/github-
 Unfortunately, you won't be able to use that same account to contribute to our GitHub organization; we do not use GitHub Enterprise.
 
 **If you don't have one already, you'll need to make a non-enterprise GitHub account at https://github.com/signup** <br>
-GitHub does offer free benefits for students through [GitHub Education](https://github.com/education/students), including access to Coplilot (a generative AI coding companion). You can access these benefits by linking your student email address to your GitHub account.
+GitHub does offer free benefits for students through [GitHub Education](https://github.com/education/students), including access to Coplilot (a generative AI coding companion). You can access these benefits via their [student application page](https://education.github.com/discount_requests/).
 
 ## Crash Course
 If you've never used git or GitHub before, **we strongly recommend watching this video** to learn the basics. 
