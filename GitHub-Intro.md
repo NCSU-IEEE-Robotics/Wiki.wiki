@@ -31,8 +31,8 @@ Git is at the core of GitHub. From [Wikipedia](https://en.wikipedia.org/wiki/Git
 > Git is a [distributed version control](https://en.wikipedia.org/wiki/Distributed_version_control) system that tracks versions of files. It is often used to control source code by programmers collaboratively developing software.
 
 What if you and your teammate are both working on the same code for a programming project? How do you combine the lines of code you wrote with theirs? Instead of manually overwriting files or copy-pasting all day, Git can merge the changes for you, warn you about conflicts, help you compare differences, and so much more!
-
 <br> 
+
 ## NCSU GitHub Accounts and IEEE Robotics
 If you've taken [E 115](https://e115.engr.ncsu.edu/introduction-to-xhtml/github-account-preparation/), you probably remember setting up a GitHub account to host your webpage project for the course. You did this on the [NCSU GitHub Enterprise](https://it.engr.ncsu.edu/services/github/) instance, a special version of GitHub that is internal to NC State. <br>
 Unfortunately, you won't be able to use that same account to contribute to our GitHub organization; we do not use GitHub Enterprise.
