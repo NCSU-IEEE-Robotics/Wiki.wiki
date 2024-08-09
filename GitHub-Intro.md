@@ -1,5 +1,5 @@
 > [!CAUTION] 
-> Documentation is in progress—this page may change!
+> Documentation in progress—this page may change!
 
 # Welcome
 So this is the IEEE Robotics Wiki you've been hearing about. <br>What can you find here? 
@@ -9,7 +9,7 @@ So this is the IEEE Robotics Wiki you've been hearing about. <br>What can you fi
 * **Software Instructions**
   * We have guides on how to install and configure the software we use (like the Arduino IDE, VSCode, PlatformIO, KiCAD, and Solidworks)
   * Even if you already have these installed, it's important to configure your software to match our needs. We have listings of specific addons, libraries, packages, and settings you'll need in order to work work with us effectively
-* Our **Standards Guide**
+* **Standards Guide**
   * Building our bot each year involves three subteams and dozens of smaller projects and tasks within each subteam
   * Keeping all of that organized is vital, so we made this guide to help everyone stay on the same page
   * It contains guidelines and examples of how to format your work (in all our various apps) so that it matches our team's needs.
@@ -91,3 +91,8 @@ TODO
 TODO
 ## Software
 TODO
+
+
+
+___
+**Page last updated:** August, 2024
