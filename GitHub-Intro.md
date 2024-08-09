@@ -32,6 +32,7 @@ Git is at the core of GitHub. From [Wikipedia](https://en.wikipedia.org/wiki/Git
 
 What if you and your teammate are both working on the same code for a programming project? How do you combine the lines of code you wrote with theirs? Instead of manually overwriting files or copy-pasting all day, Git can merge the changes for you, warn you about conflicts, help you compare differences, and so much more!
 
+<br>
 ## NCSU GitHub Accounts and IEEE Robotics
 If you've taken [E 115](https://e115.engr.ncsu.edu/introduction-to-xhtml/github-account-preparation/), you probably remember setting up a GitHub account to host your webpage project for the course. You did this on the [NCSU GitHub Enterprise](https://it.engr.ncsu.edu/services/github/) instance, a special version of GitHub that is internal to NC State. <br>
 Unfortunately, you won't be able to use that same account to contribute to our GitHub organization; we do not use GitHub Enterprise.
@@ -42,7 +43,7 @@ GitHub does offer free benefits for students through [GitHub Education](https://
 
 ## Crash Course
 If you've never used git or GitHub before, **we strongly recommend watching this video** to learn the basics. 
-In exchange for 45 minutes of your time, you'll be learning a highly valuable skill that engineers and programmers use every day. *You don't need to follow along with their examples unless you want to!*
+In exchange for 45 minutes of your time, you'll be learning a highly valuable skill that engineers and programmers use every day.
 
 [![YouTube video thumbnail](https://img.youtube.com/vi/tRZGeaHPoaw/0.jpg)](https://www.youtube.com/watch?v=tRZGeaHPoaw)
 
@@ -55,6 +56,7 @@ The [W3Schools Git Tutorial](https://www.w3schools.com/git/) is a good reference
 
 Some of the software we use (like VSCode) integrates git in its own user interface to make syncing your work with GitHub easy. You'll find details about this on each software's wiki page. 
 
+<br>
 ## Markdown
 The text on each GitHub wiki and in each readme.md file uses markdown formatting to add headings, bold, italics, links, and other things. As you're writing documentation, we strongly recommend you familiarize yourself with the [GitHub markdown reference](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
