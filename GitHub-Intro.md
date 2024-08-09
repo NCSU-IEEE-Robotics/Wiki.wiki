@@ -56,7 +56,6 @@ The [W3Schools Git Tutorial](https://www.w3schools.com/git/) is a good reference
 
 Some of the software we use (like VSCode) integrates git in its own user interface to make syncing your work with GitHub easy. You'll find details about this on each software's wiki page. 
 
-<br>
 ## Markdown
 The text on each GitHub wiki and in each readme.md file uses markdown formatting to add headings, bold, italics, links, and other things. As you're writing documentation, we strongly recommend you familiarize yourself with the [GitHub markdown reference](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
